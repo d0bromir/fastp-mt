@@ -43,7 +43,8 @@ of earlier papers remain at
 
 ## Citing
 
-Each release is archived on Zenodo. The DOI that always resolves to the
+Each release is archived on Zenodo. The current release, v1.3.3-fastp-d0bromir.27, has the version DOI
+[10.5281/zenodo.25127508](https://doi.org/10.5281/zenodo.25127508). The DOI that always resolves to the
 latest version is [10.5281/zenodo.20094435](https://doi.org/10.5281/zenodo.20094435).
 
 ## Compatibility with upstream
