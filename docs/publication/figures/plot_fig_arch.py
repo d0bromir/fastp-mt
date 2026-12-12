@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-plot_fig_arch.py  –  Pipeline architecture diagram for the fastp-gpu paper.
+plot_fig_arch.py  –  Pipeline architecture diagram for the fastp-mt paper.
 
 Saves:
     docs/publication/figures/fig_arch.pdf

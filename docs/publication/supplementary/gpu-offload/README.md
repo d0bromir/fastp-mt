@@ -4,8 +4,7 @@ This note holds the GPU material that the Application Note on fastp-mt only
 summarises. The main result of fastp-mt is its multithreaded CPU pipeline. The
 CUDA build is optional. The CPU build does not need it.
 
-The software was named fastp-gpu until December 2026. The measurements below
-were made with release v1.3.3-fastp-d0bromir.17 unless stated otherwise.
+The measurements below were made with release v1.3.3-fastp-d0bromir.17 unless stated otherwise.
 
 ## 1. What runs on the GPU
 

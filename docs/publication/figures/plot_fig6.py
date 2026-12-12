@@ -35,8 +35,8 @@ DS_ORDER = [
 
 TOOLS = [
     ('opengene',     'fastp (OpenGene)',     C_OG,  'o', '-',  1, 1.5),
-    ('d0bromir_cpu', 'fastp-GPU (CPU mode)', C_CPU, '^', '--', 3, 2.2),
-    ('d0bromir_gpu', 'fastp-GPU (GPU mode)', C_GPU, 's', '-',  2, 1.5),
+    ('d0bromir_cpu', 'fastp-mt (CPU mode)', C_CPU, '^', '--', 3, 2.2),
+    ('d0bromir_gpu', 'fastp-mt (GPU mode)', C_GPU, 's', '-',  2, 1.5),
 ]
 
 

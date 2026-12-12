@@ -14,13 +14,13 @@
 | [QUICK_REFERENCE.md](QUICK_REFERENCE.md) | Quick-reference card: build, run, constants, troubleshooting |
 | [VERSION_MANAGEMENT.md](VERSION_MANAGEMENT.md) | Auto-patch version system usage and configuration |
 | [publication/](publication/) | LaTeX sources, figures, and built PDFs of the academic paper |
-| [SOFTWARE_QUALIFICATION_REPORT.md](SOFTWARE_QUALIFICATION_REPORT.md) | IEC 62304 Software Qualification Report — requirements, tests, evidence (SQR-FASTPGPU-001) |
-| [RISK_MANAGEMENT.md](RISK_MANAGEMENT.md) | ISO 14971 Risk Management File — hazard analysis, controls, residual risk (RMF-FASTPGPU-001) |
-| [SOUP_LIST.md](SOUP_LIST.md) | IEC 62304 §8.1.2 Software of Unknown Provenance list — versions, licenses, anomaly assessment (SOUP-FASTPGPU-001) |
-| [TRACEABILITY_MATRIX.md](TRACEABILITY_MATRIX.md) | Regulatory Traceability Matrix — IEC 62304 / IVDR / ISO 15189 clauses → requirements → tests → evidence (RTM-FASTPGPU-001) |
+| [SOFTWARE_QUALIFICATION_REPORT.md](SOFTWARE_QUALIFICATION_REPORT.md) | IEC 62304 Software Qualification Report — requirements, tests, evidence |
+| [RISK_MANAGEMENT.md](RISK_MANAGEMENT.md) | ISO 14971 Risk Management File — hazard analysis, controls, residual risk |
+| [SOUP_LIST.md](SOUP_LIST.md) | IEC 62304 §8.1.2 Software of Unknown Provenance list — versions, licenses, anomaly assessment |
+| [TRACEABILITY_MATRIX.md](TRACEABILITY_MATRIX.md) | Regulatory Traceability Matrix — IEC 62304 / IVDR / ISO 15189 clauses → requirements → tests → evidence |
 | [EU_IVD_STANDARDS_REFERENCE.md](EU_IVD_STANDARDS_REFERENCE.md) | EU IVD standards reference — generic, product-agnostic overview of IVDR / IEC 62304 / ISO 14971 / ISO 15189 / EN ISO 13485 / MDCG guidance with hierarchy, key clauses, and applicability rationale (REF-IVDSW-001) |
-| [EU_CLINICAL_STANDARDS_PLAN.md](EU_CLINICAL_STANDARDS_PLAN.md) | EU clinical standards — how each standard applies to fastp-mt, clause-by-clause implementation checklist, gap analysis, and step-by-step deployment roadmap (PLAN-FASTPGPU-001) |
-| [EU_CLINICAL_COMPLIANCE.md](EU_CLINICAL_COMPLIANCE.md) | EU clinical compliance evidence — clause-by-clause demonstration of how fastp-mt meets every applicable requirement after 2026-05-10 fixes (COMP-FASTPGPU-001) |
+| [EU_CLINICAL_STANDARDS_PLAN.md](EU_CLINICAL_STANDARDS_PLAN.md) | EU clinical standards — how each standard applies to fastp-mt, clause-by-clause implementation checklist, gap analysis, and step-by-step deployment roadmap |
+| [EU_CLINICAL_COMPLIANCE.md](EU_CLINICAL_COMPLIANCE.md) | EU clinical compliance evidence — clause-by-clause demonstration of how fastp-mt meets every applicable requirement after 2026-05-10 fixes |
 
 ## Quick Start
 

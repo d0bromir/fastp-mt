@@ -1,4 +1,4 @@
-# fastp GPU CUDA Acceleration - Per-Read Statistics
+# fastp-mt CUDA Acceleration - Per-Read Statistics
 
 **Last Updated:** January 29, 2026  
 **fastp Version:** 1.3.3-d0bromir (rebased on upstream 1.3.3)  

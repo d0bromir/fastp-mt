@@ -2,7 +2,7 @@
 \midrule
 \multicolumn{5}{l}{\textit{$T=8$}} \\
 fastp v1.3.3 & 693.5 $\pm$ 1.1 & 6358 & 1.00 & 3 \\
-fastp-gpu, switches off & 1082.4 $\pm$ 0.4 & 6634 & 0.64 & 3 \\
+fastp-mt, switches off & 1082.4 $\pm$ 0.4 & 6634 & 0.64 & 3 \\
 + async decompression & 1082.7 $\pm$ 0.4 & 6598 & 0.64 & 3 \\
 + parallel compression (full CPU) & 447.3 $\pm$ 0.1 & 6587 & 1.55 & 3 \\
 full CPU + opt-in fast pre-filter pass$^\ddagger$ & 428.4 $\pm$ 0.5 & 6429 & 1.62 & 3 \\
@@ -11,7 +11,7 @@ full CPU without async decompression & 450.0 $\pm$ 0.6 & 6560 & 1.54 & 3 \\
 \midrule
 \multicolumn{5}{l}{\textit{$T=32$}} \\
 fastp v1.3.3 & 680.0 $\pm$ 24.5 & 8542 & 1.00 & 3 \\
-fastp-gpu, switches off & 1084.3 $\pm$ 0.6 & 7302 & 0.63 & 3 \\
+fastp-mt, switches off & 1084.3 $\pm$ 0.6 & 7302 & 0.63 & 3 \\
 + async decompression & 1084.5 $\pm$ 0.5 & 7306 & 0.63 & 3 \\
 + parallel compression (full CPU) & 245.3 $\pm$ 0.2 & 7087 & 2.77 & 3 \\
 full CPU + opt-in fast pre-filter pass$^\ddagger$ & 243.4 $\pm$ 0.6 & 6924 & 2.79 & 3 \\

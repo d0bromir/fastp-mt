@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-Figure B (TUS paper): Speedup ratio of fastp-gpu over upstream fastp.
+Figure B (TUS paper): Speedup ratio of fastp-mt over upstream fastp.
 
-speedup = (upstream fastp wall-time) / (fastp-gpu CPU-mode wall-time)
+speedup = (upstream fastp wall-time) / (fastp-mt CPU-mode wall-time)
 at each thread count for the four WGS benchmark datasets.
 
 Key take-aways the figure must convey:
@@ -85,7 +85,7 @@ def main():
     ax.set_xticklabels([str(t) for t in THREAD_VALS], fontsize=8)
     ax.set_xlabel('Thread count (T)', fontsize=8)
     ax.set_ylabel('Speedup over upstream fastp', fontsize=8)
-    ax.set_title('fastp-gpu CPU mode vs. upstream fastp', fontsize=9, pad=4)
+    ax.set_title('fastp-mt CPU mode vs. upstream fastp', fontsize=9, pad=4)
 
     ax.set_ylim(0.5, 3.4)
     ax.set_xlim(0.8, 40)

@@ -36,8 +36,8 @@ DS_ORDER = [
 
 TOOLS = [
     ('opengene',     'fastp (OpenGene)',  C_OG,  'o', '-',  1, 1.5),
-    ('d0bromir_gpu', 'fastp-GPU (GPU)',   C_GPU, 's', '-',  2, 1.5),
-    ('d0bromir_cpu', 'fastp-GPU (CPU)',   C_CPU, '^', '--', 3, 2.2),
+    ('d0bromir_gpu', 'fastp-mt (GPU)',   C_GPU, 's', '-',  2, 1.5),
+    ('d0bromir_cpu', 'fastp-mt (CPU)',   C_CPU, '^', '--', 3, 2.2),
 ]
 
 def load_csv(name):

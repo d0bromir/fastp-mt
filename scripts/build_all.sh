@@ -131,7 +131,7 @@ build_cpu() {
 # 3. d0bromir GPU build (profiling + CUDA)
 # ---------------------------------------------------------------------------
 build_gpu() {
-    step "Building d0bromir fastp GPU + profiling → $PROJ_DIR/fastp"
+    step "Building fastp-mt CUDA build + profiling → $PROJ_DIR/fastp"
 
     if ! command -v nvcc &>/dev/null; then
         fail "nvcc not found — cannot build GPU version. Install CUDA Toolkit."

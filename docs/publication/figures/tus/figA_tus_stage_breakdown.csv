@@ -1,4 +1,4 @@
-# Stage-level wall-clock breakdown for fastp-gpu (CPU mode, T=8).
+# Stage-level wall-clock breakdown for fastp-mt (CPU mode, T=8).
 # Derived from profiling data collected with --verbose flag.
 # loading_ms   = elapsed time of async decompression stage (maps to bottleneck B1)
 # filtering_ms = elapsed time of per-read filter/stats stage (maps to B2)

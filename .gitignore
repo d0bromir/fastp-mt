@@ -6,7 +6,6 @@ fastp-cpu
 fastp-mt
 fastp-gpu
 fastp-cpu-profile
-fastp-gpu-backup
 fastp.cpu
 
 # Runtime / profiling artifacts

@@ -17,7 +17,7 @@ import matplotlib.pyplot as plt
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(HERE, "..", "supplementary", "bioautomation-revision", "raw")
 C = {"opengene": "#2a78d6", "d0bromir_cpu": "#eb6834", "d0bromir_gpu": "#1baf7a"}
-LAB = {"opengene": "fastp v1.3.3", "d0bromir_cpu": "fastp-gpu CPU", "d0bromir_gpu": "fastp-gpu GPU"}
+LAB = {"opengene": "fastp v1.3.3", "d0bromir_cpu": "fastp-mt CPU", "d0bromir_gpu": "fastp-mt GPU"}
 MK = {"opengene": "o", "d0bromir_cpu": "s", "d0bromir_gpu": "^"}
 INK, INK2, GRID = "#0b0b0b", "#52514e", "#e6e5e1"
 plt.rcParams.update({"font.size": 9, "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2,
@@ -95,7 +95,7 @@ def stage_split(runs):
     fig, ax = plt.subplots(figsize=(5.6, 2.4))
     rows = [("One mate file, one thread,\nno overlap", [(r0, "#86b6ef", "storage read"), (r1 - r0, "#2a78d6", "ISA-L inflate"), (r2 - r1, "#184f95", "record scan")])]
     for T in sorted(walls, reverse=True):
-        rows.append((f"fastp-gpu CPU,\n{T} threads (whole pipeline)", [(walls[T], "#eb6834", "")]))
+        rows.append((f"fastp-mt CPU,\n{T} threads (whole pipeline)", [(walls[T], "#eb6834", "")]))
     for i, (lab, segs) in enumerate(rows):
         left = 0
         for w, col, name in segs:
@@ -157,7 +157,7 @@ def ablation():
     for r in csv.DictReader(open(f)):
         if r["exit"] == "0": d[(r["config"], int(r["threads"]))].append(float(r["wall_s"]))
     order = ["og", "all_off", "+async", "full_cpu", "loo_async", "fast_prestats", "gpu"]
-    lab = {"og": "fastp v1.3.3", "all_off": "fastp-gpu, switches off", "+async": "+ async decompression", "fast_prestats": "opt-in fast pre-filter\n(not output-identical)",
+    lab = {"og": "fastp v1.3.3", "all_off": "fastp-mt, switches off", "+async": "+ async decompression", "fast_prestats": "opt-in fast pre-filter\n(not output-identical)",
            "full_cpu": "+ parallel compression\n(full CPU)", "gpu": "full GPU build", "loo_async": "full CPU without\nasync decompression"}
     col = {"og": C["opengene"], "gpu": C["d0bromir_gpu"]}
     Ts = sorted({k[1] for k in d})

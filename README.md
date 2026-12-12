@@ -20,8 +20,8 @@ This project was published as **fastp-gpu** up to release v1.3.3-fastp-d0bromir.
 to fastp-mt in December 2026, following a reviewer's suggestion. The new name describes the main
 contribution, the multithreaded CPU pipeline. The program sources did not change with the name.
 In the benchmark logs and data of this repository, the old name was replaced by the new one in labels and
-paths. The measured values were not changed. Figures and tables of earlier papers keep the old name.
-Earlier releases, with the original logs, remain at
+paths. The measured values were not changed. Earlier releases, the original logs and the rendered figures
+of earlier papers remain at
 [d0bromir/fastp-gpu](https://github.com/d0bromir/fastp-gpu).
 
 ## Highlights
@@ -43,8 +43,7 @@ Earlier releases, with the original logs, remain at
 
 ## Citing
 
-Each release is archived on Zenodo. The current release, v1.3.3-fastp-d0bromir.26, has the version DOI
-[10.5281/zenodo.25122793](https://doi.org/10.5281/zenodo.25122793). The DOI that always resolves to the
+Each release is archived on Zenodo. The DOI that always resolves to the
 latest version is [10.5281/zenodo.20094435](https://doi.org/10.5281/zenodo.20094435).
 
 ## Compatibility with upstream

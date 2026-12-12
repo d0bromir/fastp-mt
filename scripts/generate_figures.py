@@ -103,8 +103,8 @@ def fig1_breakdown():
     w = 0.24
 
     bars_og  = ax1.bar(x - w, og_vals,  w, label='fastp (OpenGene baseline)', color=C_OG,  edgecolor='white', linewidth=0.5)
-    bars_cpu = ax1.bar(x,     cpu_vals, w, label='fastp-GPU (CPU mode)',       color=C_CPU, edgecolor='white', linewidth=0.5)
-    bars_gpu = ax1.bar(x + w, gpu_vals, w, label='fastp-GPU (GPU mode)',       color=C_GPU, edgecolor='white', linewidth=0.5)
+    bars_cpu = ax1.bar(x,     cpu_vals, w, label='fastp-mt (CPU mode)',       color=C_CPU, edgecolor='white', linewidth=0.5)
+    bars_gpu = ax1.bar(x + w, gpu_vals, w, label='fastp-mt (GPU mode)',       color=C_GPU, edgecolor='white', linewidth=0.5)
 
     # Speedup annotations (GPU vs OpenGene)
     for i in range(len(ds_keys)):
@@ -452,8 +452,8 @@ def fig5_thread_scaling():
 
     tools = [
         ('opengene',     'fastp (OpenGene)',  C_OG,  'o', '-'),
-        ('d0bromir_cpu', 'fastp-GPU (CPU)',   C_CPU, '^', '--'),
-        ('d0bromir_gpu', 'fastp-GPU (GPU)',   C_GPU, 's', '-'),
+        ('d0bromir_cpu', 'fastp-mt (CPU)',   C_CPU, '^', '--'),
+        ('d0bromir_gpu', 'fastp-mt (GPU)',   C_GPU, 's', '-'),
     ]
     thread_counts = sorted({t for (_, _, t) in bench.keys()})
 

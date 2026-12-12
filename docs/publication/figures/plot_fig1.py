@@ -73,8 +73,8 @@ def main():
     x = np.arange(len(ds_keys))
     w = 0.24
     bars_og  = ax1.bar(x - w, og_vals,  w, label='fastp (OpenGene baseline)', color=C_OG,  edgecolor='white', linewidth=0.5)
-    bars_cpu = ax1.bar(x,     cpu_vals, w, label='fastp-GPU (CPU mode)',       color=C_CPU, edgecolor='white', linewidth=0.5)
-    bars_gpu = ax1.bar(x + w, gpu_vals, w, label='fastp-GPU (GPU mode)',       color=C_GPU, edgecolor='white', linewidth=0.5)
+    bars_cpu = ax1.bar(x,     cpu_vals, w, label='fastp-mt (CPU mode)',       color=C_CPU, edgecolor='white', linewidth=0.5)
+    bars_gpu = ax1.bar(x + w, gpu_vals, w, label='fastp-mt (GPU mode)',       color=C_GPU, edgecolor='white', linewidth=0.5)
 
     # ── black height labels first (needed for offset calculation) ──
     for bars in [bars_og, bars_cpu, bars_gpu]:

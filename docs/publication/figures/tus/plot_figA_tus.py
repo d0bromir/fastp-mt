@@ -17,7 +17,7 @@ Reads:  figA_tus_upstream_scaling.csv  (same directory)
 Output: figA_tus_upstream_scaling.png / .pdf
 
 NOTE on what this is NOT: the old figA_tus_stage_breakdown.csv contained stage
-profiling durations from the fastp-gpu pipelined architecture where all three
+profiling durations from the fastp-mt pipelined architecture where all three
 thread groups (reader, workers, writers) run concurrently. The "loading" time
 in that data is the time until reader.join(), which approximates total wall time
 because the reader is on the critical path; the tiny "writing" tail is merely the
