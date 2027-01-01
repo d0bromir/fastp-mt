@@ -43,9 +43,17 @@ of earlier papers remain at
 
 ## Citing
 
-Each release is archived on Zenodo. The current release, v1.3.3-fastp-d0bromir.27, has the version DOI
-[10.5281/zenodo.25127508](https://doi.org/10.5281/zenodo.25127508). The DOI that always resolves to the
-latest version is [10.5281/zenodo.20094435](https://doi.org/10.5281/zenodo.20094435).
+The algorithms and the measurements are described in this article:
+
+> Panchev, D., Gueorguiev, V., Gabrovska, K., Simeonov, S. (2026) Algorithms for high-throughput FASTQ
+> preprocessing on heterogeneous CPU–GPU systems. *Journal of Computational Biology*.
+> [https://doi.org/10.1177/15578666261517258](https://doi.org/10.1177/15578666261517258)
+
+The article uses the former name of the tool, fastp-gpu.
+
+Each release is archived on Zenodo. The DOI that always resolves to the latest version is
+[10.5281/zenodo.20094435](https://doi.org/10.5281/zenodo.20094435). The Zenodo page of each release
+lists its own version DOI.
 
 ## Compatibility with upstream
 
@@ -222,9 +230,9 @@ scripts/download_contaminant_genomes.sh --list  # show available genomes
 
 ## Citation
 
-If you use this fork in academic work, please cite both the upstream paper
-*and* the archived release of fastp-mt (see [Citing](#citing)). The
-upstream citation is:
+If you use this fork in academic work, please cite the upstream paper, the
+article on this fork and the archived release of fastp-mt (see
+[Citing](#citing)). The upstream citation is:
 *Shifu Chen. fastp 1.0: An ultra-fast all-round tool for FASTQ data quality
 control and preprocessing. iMeta 4.5 (2025): e70078.*
 
